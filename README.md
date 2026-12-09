@@ -76,5 +76,5 @@
 ## 📞 Contact Me
 
 <a href="https://trucodd.github.io/trucodd/">
-  <img src="images/contact_form.png" width="760" alt="Contact form — click to open the live form" />
+  <img src="images/contact-form.svg" width="760" alt="Contact form — click to open the live form" />
 </a>
