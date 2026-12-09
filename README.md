@@ -73,8 +73,7 @@
 | :---: | :---: |
 | <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=trucodd&theme=default" alt="Overall Stats" width="100%" /> | <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=trucodd&theme=default" alt="Top Languages" width="100%" /> |
 
-## 📞 Contact Me
 
 <a href="https://trucodd.github.io/trucodd/">
-  <img src="images/contact-form.svg" width="760" alt="Contact form — click to open the live form" />
+  <img src="images/contact-form.svg" width="420" alt="Contact form — click to open the live form" />
 </a>
