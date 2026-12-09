@@ -1,0 +1,27 @@
+<svg width="560" height="390" viewBox="0 0 560 390" fill="none" xmlns="http://www.w3.org/2000/svg">
+  
+  <text x="16" y="34" fill="#1F2328" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="24" font-weight="700">Contact Me</text>
+  
+  
+  <rect x="8" y="50" width="544" height="330" rx="8" fill="#F4F5F7" stroke="#E1E4E8" stroke-width="1" />
+  
+  
+  <rect x="24" y="68" width="248" height="38" rx="6" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1" />
+  <text x="38" y="92" fill="#6E7781" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="14">Name</text>
+  
+  
+  <rect x="288" y="68" width="248" height="38" rx="6" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1" />
+  <text x="302" y="92" fill="#6E7781" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="14">Email</text>
+  
+  
+  <rect x="24" y="118" width="512" height="38" rx="6" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1" />
+  <text x="38" y="142" fill="#6E7781" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="14">Subject</text>
+  
+  
+  <rect x="24" y="168" width="512" height="142" rx="6" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1" />
+  <text x="38" y="192" fill="#6E7781" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="14">Message</text>
+  
+  
+  <rect x="444" y="324" width="92" height="38" rx="6" fill="#4CAF50" />
+  <text x="490" y="348" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="0.5">SEND</text>
+</svg>
