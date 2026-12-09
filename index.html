@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <title>Contact Me</title>
   <link rel="stylesheet" href="style.css">
-  
+
   <!-- jQuery -->
   <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
 </head>
@@ -13,8 +13,10 @@
 
   <div id="container">
     <form id="submit-form">
-      <input class="data" name="name" placeholder="Name" type="text" required />
-      <input class="data" name="email" placeholder="Email" type="email" required />
+      <div class="row">
+        <input class="data" name="name" placeholder="Name" type="text" required />
+        <input class="data" name="email" placeholder="Email" type="email" required />
+      </div>
       <input class="data" name="subject" placeholder="Subject" type="text" required />
       <textarea name="message" placeholder="Message" required></textarea>
       <button id="button" type="submit">SEND</button>
@@ -24,14 +26,14 @@
   <script>
     $("#submit-form").submit(function(e) {
       e.preventDefault();
-      
+
       // Get the submit button
       var $submitBtn = $("#button");
-      
+
       // Disable the button and change its appearance
       $submitBtn.prop("disabled", true);
       $submitBtn.text("SENDING...");
-      
+
       $.ajax({
         url: "https://script.google.com/macros/s/AKfycbzBfKV1fLQyJBntu04A66VwQ5aL_pF41azXDEK-HfEPzscLVHpbNjoKSDnO0wd1M0a0/exec",
         method: "POST",
@@ -39,7 +41,7 @@
         success: function() {
           alert("Message sent successfully!");
           $("#submit-form")[0].reset();
-          
+
           // Reset button after success
           setTimeout(function() {
             $submitBtn.prop("disabled", false);
@@ -48,7 +50,7 @@
         },
         error: function() {
           alert("Something went wrong!");
-          
+
           // Reset button after error
           $submitBtn.prop("disabled", false);
           $submitBtn.text("SEND");
