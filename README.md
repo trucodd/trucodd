@@ -75,5 +75,5 @@
 
 
 <a href="https://trucodd.github.io/trucodd/">
-  <img src="images/contact-form.svg" width="700" alt="Contact form — click to open the live form" />
+  <img src="images/contact-form.svg" width="600" alt="Contact form — click to open the live form" />
 </a>
