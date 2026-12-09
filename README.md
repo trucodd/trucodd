@@ -1,6 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1565C0,1:26C6DA&height=220&section=header&text=trucodd&fontSize=70&fontColor=ffffff&animation=fadeIn" alt="trucodd" width="100%" />
-
-[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&pause=1000&color=1E88E5&center=false&vCenter=true&width=900&height=45&lines=I+am+actively+seeking+opportunities+as+a+Full+Stack+AI+Engineer.)](#)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&pause=1000&color=1E88E5&center=false&vCenter=true&width=900&height=60&lines=I+am+actively+seeking+opportunities+as+a+Full+Stack+AI+Engineer.)](#)
 
 ## 💻 About Me
 
