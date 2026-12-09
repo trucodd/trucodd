@@ -4,7 +4,7 @@
 
 - 🖥️ Always learning and exploring new technologies every day
 - 🌟 I enjoy working on AI, web applications, and software development
-- 🔍 Actively seeking job opportunities in tech — targeting **Full Stack AI Engineer** roles
+- 🔍 Actively seeking job opportunities in tech
 - 🤝 Open to collaborating on open source projects
 
 ## 🛠️ My Tech Stack
