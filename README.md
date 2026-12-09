@@ -1,4 +1,4 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&pause=1000&color=1E88E5&center=false&vCenter=true&width=900&height=60&lines=I+am+actively+seeking+opportunities+as+a+Full+Stack+AI+Engineer.)](#)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&pause=1000&color=1E88E5&center=false&vCenter=true&width=900&height=45&lines=I+am+actively+seeking+opportunities+as+a+Full+Stack+AI+Engineer.)](#)
 
 ## 💻 About Me
 
