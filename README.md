@@ -18,8 +18,6 @@
 ![Django REST Framework](https://img.shields.io/badge/Django_REST_Framework-A30000?style=for-the-badge)
 ![REST API](https://img.shields.io/badge/REST_API-4A90E2?style=for-the-badge)
 
-*RESTful API development · authentication & auth flows · backend business logic · integration with frontend clients*
-
 ### 🎨 Frontend
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -30,16 +28,12 @@
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 
-*Responsive user interfaces · client-side REST API integration*
-
 ### 🗄️ Data & Databases
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge)
-
-*SQL query design & optimization · data normalization · structured application data handling*
 
 ### 🤖 AI / ML Integration
 
@@ -54,8 +48,6 @@
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 
-*RAG pipelines · embeddings & vector stores · classical ML with scikit-learn, NumPy & Pandas*
-
 ### 🚀 DevOps & Delivery
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
@@ -67,7 +59,7 @@
 ![CI/CD](https://img.shields.io/badge/CI/CD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
 
-*CI/CD fundamentals · AWS familiarity · disciplined debugging, testing & documentation practices*
+
 
 | 📊 **Overall Stats** | 🗒️ **Top Languages** |
 | :---: | :---: |
